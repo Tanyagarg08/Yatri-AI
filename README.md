@@ -1,16 +1,16 @@
-# ✈️ AI Travel Planner
+#  AI Travel Planner
 
 An AI-powered travel planning web app that generates complete trip plans in seconds. Enter your source and destination city, and get real-time weather forecasts, AI-generated flight & hotel recommendations, budget breakdown in INR, and a day-by-day itinerary — all for free.
 
 ---
 
-## 🚀 Live Demo
+##  Live Demo
 
 https://yatri-ai-gargtanya191-8094s-projects.vercel.app/
 
 ---
 
-## 📸 Screenshots
+##  Screenshots
 ##  Home Page
 <img width="1864" height="911" alt="Screenshot 2026-06-08 134026" src="https://github.com/user-attachments/assets/22f6e8b3-3c63-48ca-868d-f28eb61fed3d" />
 
@@ -26,21 +26,21 @@ https://yatri-ai-gargtanya191-8094s-projects.vercel.app/
 
 ---
 
-## ✨ Features
+##  Features
 
-- 🤖 **AI-Generated Plans** — Uses Groq / Gemini / OpenRouter to generate complete trip plans
-- 🌤️ **Real-Time Weather** — Live weather forecast from OpenWeatherMap
-- ✈️ **Flight Recommendations** — AI-suggested flights with Google Flights link
-- 🏨 **3 Hotel Options** — Budget, Best Value & Luxury with real images from Pexels
-- 💰 **Budget Breakdown** — Full cost breakdown in INR with pie chart
-- 🗺️ **Day-by-Day Itinerary** — Detailed itinerary with time slots and activity icons
-- 📥 **Download Plan** — Download your complete trip plan as a text file
-- 🔗 **Book on Booking.com** — Direct links to book hotels
-- 🏙️ **City Autocomplete** — Smart suggestions for Indian cities
+-  **AI-Generated Plans** — Uses Groq / Gemini / OpenRouter to generate complete trip plans
+-  **Real-Time Weather** — Live weather forecast from OpenWeatherMap
+-  **Flight Recommendations** — AI-suggested flights with Google Flights link
+-  **3 Hotel Options** — Budget, Best Value & Luxury with real images from Pexels
+-  **Budget Breakdown** — Full cost breakdown in INR with pie chart
+-  **Day-by-Day Itinerary** — Detailed itinerary with time slots and activity icons
+-  **Download Plan** — Download your complete trip plan as a text file
+-  **Book on Booking.com** — Direct links to book hotels
+-  **City Autocomplete** — Smart suggestions for Indian cities
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 **Frontend**
 - React + Vite
@@ -56,7 +56,7 @@ https://yatri-ai-gargtanya191-8094s-projects.vercel.app/
 
 ---
 
-## ⚙️ Setup & Installation
+##  Setup & Installation
 
 ### Prerequisites
 - Node.js v18+
@@ -114,7 +114,7 @@ Open **http://localhost:5173** in your browser 🎉
 
 ---
 
-## 🔑 Free API Keys
+##  Free API Keys
 
 | Service | Link | Free Tier |
 |---------|------|-----------|
@@ -126,7 +126,7 @@ Open **http://localhost:5173** in your browser 🎉
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 AI-Travel-Planner/
@@ -147,13 +147,13 @@ AI-Travel-Planner/
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 Pull requests are welcome! For major changes, please open an issue first.
 
 ---
 
-## 📄 License
+##  License
 
 MIT License
 
